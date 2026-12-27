@@ -1,0 +1,4 @@
+# No subir informes ni resumenes de la empresa
+*.pdf
+*.pptx
+*.xlsx
